@@ -1,1 +1,1 @@
-"HELLO world"
+print("Hello from Jenkins and Python!")
